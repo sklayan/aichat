@@ -1,0 +1,17 @@
+
+server:
+  port=8080
+
+knife4j:
+  enable: true
+  openapi:
+    title: 脑筋急转弯api文档
+    group:
+      default:
+        group-name: 默认分组
+        api-rule: package
+        api-rule-resources:
+          - org.example.aichat.controller
+
+ark:
+  apiKey: "8a2bcf81-2092-4442-b1c6-578a2c97d5fc"
